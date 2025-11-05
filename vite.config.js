@@ -1,6 +1,7 @@
 /** @type {import('vite').UserConfig} */
 export default {
   plugins: [],
+  base: '/weather-/',
   define: {
     'process.env': process.env
   },
